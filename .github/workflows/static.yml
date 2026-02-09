@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine’s Day 💖</title>
+ 
+
+<style>
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background: linear-gradient(to bottom, #ffe6f0, #fff);
+  text-align: center;
+  overflow: hidden;
+}
+
+.page {
+  display: none;
+  height: 100vh;
+  padding: 40px;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  color: #c2185b;
+  font-size: 3em;
+}
+
+p {
+  font-size: 1.4em;
+  color: #6a003a;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 1.1em;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #c2185b;
+  color: white;
+  margin-top: 30px;
+}
+
+button:hover {
+  background-color: #e91e63;
+}
+
+/* Hearts animation */
+.heart {
+  position: absolute;
+  color: red;
+  font-size: 24px;
+  animation: float 6s infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity: 1; }
+  100% { transform: translateY(-10vh); opacity: 0; }
+}
+
+/* Photo frame */
+.frame {
+  border: 10px solid #f8bbd0;
+  padding: 15px;
+  display: inline-block;
+  border-radius: 20px;
+  background: white;
+}
+
+/* Letter box */
+.letter {
+  max-width: 750px;
+  margin: auto;
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+/* Valentine question */
+#noBtn {
+  position: absolute;
+  background-color: #999;
+}
+
+/* Side layout for cats + photo */
+.side-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Side cat GIFs */
+.side-gif {
+  width: 120px;
+}
+
+/* Main couple photo */
+.main-photo {
+  width: 400px; /* change from 300px */
+  border-radius: 15px;
+}
+/* Romantic text under photo */
+.romantic-text {
+  margin-top: 15px;
+  font-style: italic;
+  font-size: 1.2em;
+}
+.big-text {
+  font-size: 2em;
+}
+
+
+</style>
+
+
+</head>
+
+<body>
+
+<audio id="bgmusic" loop style="display:none">
+  <source src="https://voca.ro/1ljae02PhoAK" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Happy Valentine’s Day! 💖
+ </h1>
+<p class="big-text">Andreiuca mea.</p>
+  
+  <p> <img src="liebe-heart.gif" width="370"> </p>
+
+  <button onclick="nextPage(1)">Next ➜</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <div class="side-layout">
+
+    <!-- Left cat -->
+    <img src="heart-gif.gif" class="side-gif">
+
+    <h1>Buzz🐝 & Bloom🌹</h1>
+
+    <!-- Center photo -->
+    <div class="frame">
+      <img src="IMG_4986.jpg" class="main-photo" width="600">
+      <p class="romantic-text">
+        Nu am știut întotdeauna de ce... <br>
+        Dar am știut că te vreau mereu aproape <br>
+        (chiar și atunci când negam asta).
+      </p>
+    </div>
+
+    <!-- Right cat -->
+    <img src="giphy.gif" class="side-gif">
+
+  </div>
+
+ <button onclick="nextPage(2)">Next ➜</button>
+</div>
+
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+<img src="giphy (1).gif" class="side-gif">
+
+  <div class="letter">
+    <h2> Andreiuca mea dragă 💌</h2>
+    <p>
+      <!-- WRITE YOUR LETTER HERE -->
+      Încă din 13 mai 2025, m-ai impresionat prin felul tău de a fi, prin cum strălucești în orice loc unde te afli, prin cât de iubiți și apreciați se simt toți în jurul tău, prin frumusețea (în toate modurile posibile), eleganța și delicatețea ta... Și nu în ultimul rând, prin glumele de Galati la care mă crăcănez de râs. <br>
+Tu îmi arăți în fiecare zi ce înseamnă iubirea și cum ar trebui să se simtă, ai grijă de mine cum ai și de maimuțe când ești acasă și cum ai de orice ființă care îți e dragă. Mereu mi-ai fost, și tu mie, foarte dragă și te-am admirat. <br>
+Îți sunt veșnic recunoscător că ai rămas în viața mea și că mă iubești în felul ăsta. Mă faci să mă simt complet, iubit, extraordinar de fericit doar când te văd sau îți aud vocea superbă...<br>
+Dintre toate floricelele din Univers... Te-aș bâzâi doar pe tine.
+    </p>
+  </div>
+  <button onclick="nextPage(3)">Next ➜</button>
+
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <h1>🌹🌹🌹</h1>
+  <p>
+    Pentru cea mai minunată femeie din Univers...<br>
+    care mă încântă cu prezența ei în fiecare zi.<br>
+    Ești tot ce mi-aș putea dori vreodată.
+  </p>
+<img src="bunny.png" class="main-photo" width="350">
+ <button onclick="nextPage(4)">Next ➜</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+  <h1>Will you be my Valentine? 💘</h1>
+  <button onclick="nextPage(5)">Yes 💕</button>
+  <button id="noBtn">No 😠</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="page6">
+  
+  <p>
+    Îți mulțumesc din toată inima,<br>
+    scumpica mea.<br>
+    Te iubesc.🌹❤️<br>
+  </p>
+<img src="bee2.png" class="main-photo" width="450">
+<p>
+   P.s. Am venit să te bâzâi și nu mai scapi...
+  </p>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const bgmusic = document.getElementById("bgmusic");
+  let musicStarted = false;
+
+  function nextPage(n) {
+    // Start music on first click
+    if (!musicStarted) {
+      bgmusic.play().catch(() => {
+        console.log("User interaction required to start audio");
+      });
+      musicStarted = true;
+    }
+
+    // Switch pages
+    document.getElementById("page" + n).classList.remove("active");
+    document.getElementById("page" + (n + 1)).classList.add("active");
+  }
+
+  // Floating hearts
+  for (let i = 0; i < 20; i++) {
+    let heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+    document.body.appendChild(heart);
+  }
+
+  // No button escape
+  const noBtn = document.getElementById("noBtn");
+  noBtn.addEventListener("mouseover", () => {
+    noBtn.style.left = Math.random() * 80 + "vw";
+    noBtn.style.top = Math.random() * 80 + "vh";
+  });
+
+  window.nextPage = nextPage;
+
+});
+</script>
+
+
+</body>
+</html>            -------- this is my current code- can u integrate the song in it how we said? 
